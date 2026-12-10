@@ -19,5 +19,5 @@
 
 | # | თემა | თარიღი | სტატუსი |
 |---|---|---|---|
-| 2.7 | [Few-shot მხარდაჭერის ასისტენტისთვის](homework/02-prompt-engineering/2.7-few-shot-support-assistant/) | 2026-12-10 | მიმდინარე (v1.2 ტესტები) |
+| 2.7 | [Few-shot მხარდაჭერის ასისტენტისთვის](homework/02-prompt-engineering/2.7-few-shot-support-assistant/) | 2026-12-10 | შესრულებული |
 | 2.8 | [ამოცანის ტიპების ბიბლიოთეკა](homework/02-prompt-engineering/2.8-task-type-library/) | 2026-12-10 | შესრულებული |
