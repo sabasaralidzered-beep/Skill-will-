@@ -23,4 +23,5 @@ Skillwill, AI Tools (თბილისი, შემოდგომა 2026)
 |---|---|---|---|
 | 2.7 | [ჩატ-ბოტი ზუსტია, მაგრამ "რობოტივით" ჟღერს](homework/02-prompt-engineering/2.7-few-shot-support-assistant/) | few-shot | 6 ტესტი: 2 გაუმჯობესდა, 0 გაუარესდა, 0 მოგონილი ფაქტი |
 | 2.8 | [AI იგონებს დაპირებებს და ცვლის ციფრებს](homework/02-prompt-engineering/2.8-task-type-library/) | prompt შაბლონები + შეზღუდვები | 4 მრავალჯერადი შაბლონი, 0 მოგონილი დაპირება |
+| 2.9 | [„იფიქრე ნაბიჯ-ნაბიჯ“: სად შველის და სად არა](homework/02-prompt-engineering/2.9-chain-of-thought/) | chain-of-thought + XML ტეგები | CoT 80% vs 70%; კალენდრის დათვლა გამოსწორდა |
 | ფინალი | [მაღაზიის შეტყობინებები 90 წთ/დღე ჭამს](projects/final-ai-automation/) | Claude Project + ChatGPT + Gemini, ტესტით არჩეული | Claude 5/5 vs ChatGPT 4/5; ≈8.5-9 სთ/კვირაში დაზოგილი |
