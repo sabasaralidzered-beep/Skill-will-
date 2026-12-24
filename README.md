@@ -27,4 +27,8 @@ Skillwill, AI Tools (თბილისი, შემოდგომა 2026)
 | 4.1 | [ინსტრუქცია ინგლისურად თუ ქართულად?](homework/02-prompt-engineering/4.1-english-vs-georgian-prompt/) | A/B ტესტი + ტოკენები | ინგლისური მხოლოდ 4,7%-ით იაფი, ქართული ხარისხით უკეთესი |
 | 4.2 | [ასისტენტი ზედმეტს ლაპარაკობს](homework/02-prompt-engineering/4.2-georgian-style-guide/) | სტილის გზამკვლევი + few-shot | ზედმეტი ინფორმაცია 3/5 → 0/5, პასუხი -35% |
 | 4.3 | [AI-მ თავისი ინსტრუქცია თვითონ დაწერა](homework/02-prompt-engineering/4.3-meta-prompt/) | meta-prompting + A/B ტესტი | სრული პასუხი 0/3 → 3/3, ზედმეტი ინფორმაცია 0/5 |
+| 4.4 | [3 გზამკვლევი, 1 ამოცანა](homework/02-prompt-engineering/4.4-three-guides-one-task/) | შედარება 3 მოდელში, 44 გაშვება | მაგალითებმა ChatGPT 0,7 → 2,0 და Gemini 1,0 → 2,0 გააუმჯობესა (3-დან) |
+| 4.5 | [ინვოისიდან სუფთა ცხრილი](homework/02-prompt-engineering/4.5-invoice-extraction-chain/) | 3-რგოლიანი ჯაჭვი | 8/8 პოზიცია სწორი, ნაპოვნია 10 ₾-ის შეცდომა |
+| 4.6 | [კაფეს გაყიდვების ანალიზი](homework/02-prompt-engineering/4.6-csv-sales-analysis/) | CSV ანალიზი + გადამოწმება Sheets-ში | 3/3 რიცხვი დაემთხვა, ნაპოვნია სუსტი დღე |
+| 4.7 | [კლინიკის ჯავშნის საუბრის რუკა](homework/02-prompt-engineering/4.7-conversation-map/) | Happy path + გრაისის მაქსიმები | 6 ფრაზიდან 5 გასწორდა |
 | ფინალი | [მაღაზიის შეტყობინებები 90 წთ/დღე ჭამს](projects/final-ai-automation/) | Claude Project + ChatGPT + Gemini, ტესტით არჩეული | Claude 5/5 vs ChatGPT 4/5; ≈8.5-9 სთ/კვირაში დაზოგილი |
