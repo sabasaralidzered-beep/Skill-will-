@@ -31,4 +31,5 @@ Skillwill, AI Tools (თბილისი, შემოდგომა 2026)
 | 4.5 | [ინვოისიდან სუფთა ცხრილი](homework/02-prompt-engineering/4.5-invoice-extraction-chain/) | 3-რგოლიანი ჯაჭვი | 8/8 პოზიცია სწორი, ნაპოვნია 10 ₾-ის შეცდომა |
 | 4.6 | [კაფეს გაყიდვების ანალიზი](homework/02-prompt-engineering/4.6-csv-sales-analysis/) | CSV ანალიზი + გადამოწმება Sheets-ში | 3/3 რიცხვი დაემთხვა, ნაპოვნია სუსტი დღე |
 | 4.7 | [კლინიკის ჯავშნის საუბრის რუკა](homework/02-prompt-engineering/4.7-conversation-map/) | Happy path + გრაისის მაქსიმები | 6 ფრაზიდან 5 გასწორდა |
+| 4.8 | [კლინიკის ასისტენტის პერსონა „ღიმი“](homework/02-prompt-engineering/4.8-persona-sheet/) | Persona, system prompt | ტონი 10/10, სიგრძე 9/10 |
 | ფინალი | [მაღაზიის შეტყობინებები 90 წთ/დღე ჭამს](projects/final-ai-automation/) | Claude Project + ChatGPT + Gemini, ტესტით არჩეული | Claude 5/5 vs ChatGPT 4/5; ≈8.5-9 სთ/კვირაში დაზოგილი |
